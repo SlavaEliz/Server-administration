@@ -1,1 +1,11 @@
-
+apiVersion: 1
+providers:
+  - name: eBPF lab
+    orgId: 1
+    folder: eBPF Lab
+    type: file
+    disableDeletion: false
+    allowUiUpdates: false
+    updateIntervalSeconds: 30
+    options:
+      path: /var/lib/grafana/dashboards
