@@ -1,1 +1,3 @@
-
+# Install this line with crontab -e as the backup user.
+# Keep the server running and adjust the example subnet and port as needed.
+30 2 * * * FTP_BACKUP_PORT=2121 "$HOME/ftp-backup-lab/backup.sh" "$HOME/ftp-backup-lab/data" 192.168.56.17/29 >> "$HOME/ftp-backup-lab/backup.log" 2>&1

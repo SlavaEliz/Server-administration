@@ -1,0 +1,7 @@
+[Unit]
+Description=Archive files and upload to a lab FTP server
+
+[Service]
+Type=oneshot
+Environment=FTP_BACKUP_PORT=2121
+ExecStart=%h/ftp-backup-lab/backup.sh %h/ftp-backup-lab/data 192.168.56.17/29
