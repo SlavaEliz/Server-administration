@@ -1,0 +1,18 @@
+[Unit]
+Description=FTP storage for the backup lab
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+DynamicUser=yes
+StateDirectory=ftp-backup
+StateDirectoryMode=0700
+EnvironmentFile=/etc/ftp-backup/server.env
+LoadCredential=ftp-password:/etc/ftp-backup/ftp-password
+ExecStart=/usr/bin/python3 /usr/local/lib/ftp-backup/ftp_server.py
+Restart=on-failure
+RestartSec=5s
+
+[Install]
+WantedBy=multi-user.target
