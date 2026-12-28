@@ -1,0 +1,9 @@
+*.netrc
+.netrc
+*.log
+*.tar.gz
+*.part
+__pycache__/
+.env
+server/server.env
+server/ftp-password
